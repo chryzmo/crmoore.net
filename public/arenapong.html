@@ -9,12 +9,24 @@
 </head>
 <body>
   <nav>
-    <a href="/">Home</a>
-    <a href="/arenapong">Arena Pong</a>
+    <a href="/" class="logo" aria-label="Home">CM</a>
   </nav>
   <main>
     <h1>Arena Pong</h1>
     <iframe class="game" src="https://arenapong.pages.dev/" title="Arena Pong" allow="fullscreen; gamepad; autoplay" allowfullscreen></iframe>
+    <p class="about">
+      Arena Pong is a prototype of running the entire backend of a multiplayer pong game on the
+      <a href="https://supabase.com">Supabase</a> platform. Two to eight players defend gates on
+      a circular board, with optional power-ups like wide paddles, shields and multiball.
+    </p>
+    <p class="about">
+      There is no game server. Players sign in anonymously with Supabase Auth, rooms and match
+      results live in Postgres behind Row Level Security, and Realtime channels carry presence,
+      inputs and game state between browsers. One player's browser hosts the match and runs the
+      physics at 60 Hz. The frontend is strict TypeScript built with Vite, drawing to a Canvas 2D
+      board with no UI framework. The source is on
+      <a href="https://github.com/chryzmo/supapong">GitHub</a>.
+    </p>
   </main>
 </body>
 </html>
