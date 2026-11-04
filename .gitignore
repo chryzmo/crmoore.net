@@ -1,0 +1,18 @@
+# Wrangler local state and logs
+.wrangler/
+.dev.vars*
+
+# Node (if tooling is added later)
+node_modules/
+npm-debug.log*
+
+# Environment files
+.env*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
