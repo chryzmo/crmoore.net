@@ -2,7 +2,7 @@
 
 Static site served by Cloudflare Pages.
 
-- `/` (`public/index.html`): landing page with GitHub and LinkedIn links
+- `/` (`public/index.html`): landing page with personal GitHub, work GitHub and LinkedIn links
 - `/arenapong` (`public/arenapong.html`): embeds Arena Pong from https://arenapong.pages.dev
 
 ## Local preview
