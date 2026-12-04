@@ -1,0 +1,10 @@
+{
+  // Static site: serve everything in public/ as assets.
+  "name": "crmoore-net",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./public"
+  },
+  // Required by `wrangler preview`, which Workers Builds runs for non-main branches.
+  "previews": {}
+}
